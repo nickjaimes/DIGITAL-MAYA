@@ -349,3 +349,18 @@ https://api.star-history.com/svg?repos=yourusername/digital-maya&type=Date
 Digital Maya - Where ancient wisdom meets artificial intelligence. Join us in building systems that think in centuries, not just seconds.
 
 "In Lak'ech" - I am another yourself
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. A Complete Framework for Modern Innovation`
+2. `2. Tzolk'in Temporal Optimization Algorithm`
+3. `3.Glyphic Neural Networks - Hieroglyphic AI Systems`
+4. `4. Pyramid Distributed Computing Architecture`
+5. `5. Quantum Pyramid Computing`
+6. `6. Astronomical Data Processing - Maya Cosmos Intelligence`
+7. `7. ASTRO PREDICTIVE AI ENGINE`
+8. `8. VIGESIMAL QUANTUM COMPUTING FRAMEWORK`
+9. `9. WHITEPAPER : DIGITAL MAYA`
+10. `10. CITY STATE GOVERNANCE MODEL FOR DAO’s`
